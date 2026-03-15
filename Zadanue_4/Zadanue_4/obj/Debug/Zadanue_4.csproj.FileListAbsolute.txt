@@ -1,0 +1,7 @@
+C:\Users\idzuk\source\repos\Zadanue_4\Zadanue_4\bin\Debug\Zadanue_4.exe.config
+C:\Users\idzuk\source\repos\Zadanue_4\Zadanue_4\bin\Debug\Zadanue_4.exe
+C:\Users\idzuk\source\repos\Zadanue_4\Zadanue_4\bin\Debug\Zadanue_4.pdb
+C:\Users\idzuk\source\repos\Zadanue_4\Zadanue_4\obj\Debug\Zadanue_4.csproj.AssemblyReference.cache
+C:\Users\idzuk\source\repos\Zadanue_4\Zadanue_4\obj\Debug\Zadanue_4.csproj.CoreCompileInputs.cache
+C:\Users\idzuk\source\repos\Zadanue_4\Zadanue_4\obj\Debug\Zadanue_4.exe
+C:\Users\idzuk\source\repos\Zadanue_4\Zadanue_4\obj\Debug\Zadanue_4.pdb
